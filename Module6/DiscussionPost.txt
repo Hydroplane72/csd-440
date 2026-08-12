@@ -1,0 +1,9 @@
+Discuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts.
+
+Select at least two of the following topics for your initial post:
+
+Explain the operator used to access methods and properties inside a class.
+Illustrate the syntax used to declare a class in PHP.
+Explain the term garbage collection.
+Explain the $this reference.
+Describe the purpose of a destructor function.

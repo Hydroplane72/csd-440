@@ -1,0 +1,12 @@
+Write a form program that prompts a user to enter seven different fields of data, using a minimum of four different data type entries.
+When the form is submitted to your PHP CGI, you are then to verify that all fields were populated and the data was correctly entered.
+Then, in your return, display the data entered in a well-formatted page; otherwise, you will return an error display to report the problem.
+Title all files starting with your first name, such as <YourFirstName> Form.php. Examples:
+JohnForm.php
+JohnForm.html
+SueResponse.php
+LarryReply.php
+Etc.
+Review code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.
+Ensure you include standard HTML tags.

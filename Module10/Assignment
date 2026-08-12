@@ -1,0 +1,8 @@
+Follow the directions below:
+
+Write a form program that prompts a user to enter a minimum of 8 different fields of data.
+When the form is submitted to your PHP CGI, use the function json_encode to encode your data into a JSON format.
+Then, in your return, display the data in the JSON format inside a well-formatted output display; otherwise, you will return an error display to report the problem.
+Title all files starting with your first name, such as <YourFirstName> JSON.php.
+Review the code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.

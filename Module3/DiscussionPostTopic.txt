@@ -1,0 +1,21 @@
+Discuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts. Select at least two of the following topics for your initial post.scuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts. Select at least two of the following topics for your initial post.
+
+The four loop structures PHP uses.
+What loop structure is used to iterate through an Array?
+Explain the purpose of the group statement, include and require.
+Explain the purpose of the group statement include_once and require_once.
+
+
+'What', 'How', and 'Why'
+
+What: What are you writing about? Give the audience a brief overview of the topic by providing them with foundational information (history, background information, etc.).
+How: How is the information relevant? Apply personal knowledge (this can be through research or actual practiced knowledge) to build trust with the audience.
+Why: Justify your position and/or course of action. The audience needs proof that the information you are presenting is creditable and actionable.
+
+
+Assignment Requirements and Grading:
+An initial post is due by Thursday, 11:59 p.m. CST.
+For the initial post to be considered substantive, it should be at least 250 words in length and fully cover the topics being presented. Single sentence definitions or responses will not be awarded points.
+You must submit a post in order to view your peers' posts. Tip: Create your post in a Word document and then copy and paste your work into the thread.
+A minimum of three (3) responses, to the original threads of other students, of 100-200 words each, are due by Sunday, 11:59 p.m., CST.
+Review the Grading Rubric for further help.

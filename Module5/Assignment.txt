@@ -1,0 +1,7 @@
+
+Write a program that creates and displays an array of customers (minimum of 10 customers) that includes their first name, last name, age, and phone number.
+Then, using array methods, find several records and display the customer information based on different data fields.
+Title the PHP file as <YourFirstName> Customers.php.
+Ensure you include standard HTML tags.
+Review the code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.

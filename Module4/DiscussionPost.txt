@@ -1,0 +1,15 @@
+Discuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts. Select at least two of the following topics for your initial post.
+
+Explain the use of curly brackets in complex string syntax.
+What function can be used to determine if a specific character exists in a string?
+The differences between the following two functions:
+str_replace()
+str_ireplace()
+What function is used to split a string into an indexed array?
+The difference between the following two functions:
+strcasecmp()
+strcmp()
+The difference between the following two functions:
+similar_text()
+levenshtein()
+Describe the purpose of the | character.

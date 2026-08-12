@@ -1,0 +1,8 @@
+Currently, approximately 80% of all server-side applications have PHP as their primary programming language. In addition, PHP is considered to be the most vulnerable. With that, discuss two of the following most dangerous PHP issues you should avoid:
+
+Cross-site scripting
+Cross-site request forgery
+Buffer Overflows
+SQL injection
+Session and Cookie Hijacking
+Secure Files Uploads

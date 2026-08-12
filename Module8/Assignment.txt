@@ -1,0 +1,25 @@
+For this assignment, the database you will use is baseball_01. The database ID you will use to log in is student1, and the password is pass.
+
+
+
+The table you create and populate is to focus on a topic that interests you. Using MySQLi, write PHP programs (4 total) to create and populate a DB table to be used in Module 9. You will need PHP scripts to:
+
+Create your table
+Drop your table
+Populate your table
+Query to test your table
+
+
+Title the PHP files similar to CreateTable.php. Examples:
+
+JohnCreateTable.php
+SueDropTable.php
+LarryPopulateTable.php
+TomQueryTable.php
+Etc.
+
+
+Your table is to have a minimum of 5 fields, with more than one data type.
+Ensure you include standard HTML tags.
+Review code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.

@@ -1,0 +1,12 @@
+Research information on MySQL and MySQLi in PHP finding:
+
+Advantages and/or disadvantages
+Differences between MySQL and MySQLi
+In addition, discuss several of the following MySQLi functions, providing a minimum of three examples:
+
+mysqli_connect function
+mysqli_select_db function
+mysqli_query function
+mysqli_num_rows function
+mysqli_fetch_array function
+mysqli_close function

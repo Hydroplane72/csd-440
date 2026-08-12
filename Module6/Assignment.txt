@@ -1,0 +1,9 @@
+Write a program that defines a class titled MyInteger. The class is to hold a single integer that is set in the constructor by a parameter. The class is to have methods isEven(int) and isOdd(int).
+In addition, the class will have an isPrime() method.
+Lastly, you are to have a getter and setter method.
+Create two instances and test all methods.
+Title the PHP class as <YourFirstName> MyInteger (no spaces).
+Title the PHP file as <YourFirstName> MyInteger .php (no spaces).
+Ensure you include standard HTML tags.
+Review the code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.

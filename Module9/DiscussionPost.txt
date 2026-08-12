@@ -1,0 +1,6 @@
+Research information on PHP PDO and discuss the following:
+
+Benefits of using the PDO.
+Classes in PDO.
+Databases that support PDO.
+PDO or MySQL.

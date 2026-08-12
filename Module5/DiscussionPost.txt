@@ -1,0 +1,19 @@
+Discuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts. Select at least two of the following topics for your initial post:
+
+Explain the difference between assigning a key with an indexed array and an associated array.
+
+What is the purpose of the internal array pointer, and why would you need it?
+
+The difference between the following two functions:
+in_array()
+array_search()
+Explain the array_key_exist() function.
+The difference between the following two functions:
+sort()
+asort()
+The difference between the following two functions:
+ksort()
+krsort()
+The difference between the following two functions:
+array_diff()
+array_intersect()

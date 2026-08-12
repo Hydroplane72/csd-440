@@ -1,0 +1,10 @@
+Starting with the PHP table created in Module 2, write a function that will be used to generate the value to be displayed in each cell. The function will take two random numbers as the parameters and will then return the sum. The function is to be placed in an external file.
+
+Title the PHP file as <YourFirstName> Table3.php.  Examples:
+JohnTable3.php
+SueTable3.php
+LarryTable3.php
+Etc.
+Ensure you include standard HTML tags.
+Review the code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.

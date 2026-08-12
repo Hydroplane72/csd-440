@@ -1,0 +1,12 @@
+For this assignment, the database you will use is the one created in Module 8. Using MySQLi, write PHP programs (3 files) that provide:
+
+Index page with links to all following PHPs
+Query page to search based on user form input
+Form page for adding a record
+Include all files from Module 8.
+
+
+All pages need to be well formatted in their display, like previous modules, title all files starting with your first name, such as <YourFirstName> Query.php or <YourFirstName>Forms.php, etc.
+Ensure you include standard HTML tags.
+Review code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.

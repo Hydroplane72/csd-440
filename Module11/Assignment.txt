@@ -1,0 +1,11 @@
+Create a PDF holding all your database data from Module 8.
+
+In the PDF, display general information about the topic related to the data, and then display the data in a table format.
+
+Include in your data table a header and a footer.
+
+Title all files starting with your first name, such as <YourFirstName> PDF.php.
+
+Review the code documentation requirements and ensure you meet them in your code.
+
+Thoroughly test your code to verify it functions correctly and displays the correct output.

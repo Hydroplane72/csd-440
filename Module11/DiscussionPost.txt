@@ -1,0 +1,6 @@
+Research information on Linux vs. Windows. Based on the information found, discuss the differences comparing Windows and Linux on the advantages and disadvantages of each. Include differences between their command-line operations. Provide some examples. Some helpful websites may be:
+
+Linux Command Line Cheat Sheet:
+Linux Command Line Cheat Sheet
+Windows Command Line Sheet:
+Windows Command Line Cheat Sheet

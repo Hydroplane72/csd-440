@@ -1,0 +1,5 @@
+Write a program that checks to see if a string is a palindrome. Include six examples in your code that display the string in both orders, three being a palindrome and three not. Indicate in your display the resulting test in a function you have written to test each of the six strings.
+Similar to your last three programming assignments, title the PHP file as <YourFirstName> Palindrome.php.
+Ensure you include standard HTML tags.
+Review the code documentation requirements and ensure you meet them in your code.
+Thoroughly test your code to verify it functions correctly and displays the correct output.
