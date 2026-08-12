@@ -217,3 +217,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 Module1/~$zendaal_Mod1_2_CSD-440.docx
+
+# Copilot instructions and VS Code workspace config (local only)
+.github/copilot-instructions.md
+.vscode/
