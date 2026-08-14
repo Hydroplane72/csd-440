@@ -1,4 +1,4 @@
-Discuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts. Select at least two of the following topics for your initial post.scuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts. Select at least two of the following topics for your initial post.
+Discuss the following topics on PHP features. Provide a code example for each topic selected to elaborate on your thoughts. Select at least two of the following topics for your initial post.
 
 The four loop structures PHP uses.
 What loop structure is used to iterate through an Array?
