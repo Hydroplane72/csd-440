@@ -15,7 +15,7 @@ if ($position === false) {
     echo "Character found at position: ". $position;
 }
 ```
-
+## Why would you use it?
 You would use the `strpos()` function to check if a specific character or substring exists within a string. It is useful for conditional checks, such as determining if a string contains a certain word or character before performing further operations.
 
 
@@ -33,3 +33,6 @@ print_r($array);
 
 ## Why would you use it?
 You would use the `explode()` function when you need to break a string into smaller parts based on a specific delimiter. This is particularly useful for processing data formatted in a specific way, such as CSV files or user input containing multiple values separated by commas or other delimiters. By converting the string into an array, you can easily manipulate and access individual elements of the data. In very old systems, you would often see data stored in a single field and separated by a delimiter, so this function is very useful for parsing that data into a more manageable format. There is a name we have for it at work, we call it "occurs data" because it is data that occurs in a single field multiple times and is separated by a delimiter or fixed length.
+
+# My opinion on both functions
+Both are very useful functions that have equivalents in many other languages. I have used both to extract from older systems quite often. Given today's education system, many developers have learned not to do things that require these functions, as they can be considered inefficient at scale. For brand new applications, you may not see these functions used as often. However, for legacy systems and data extraction, they remain highly relevant and useful. If you need to use them in newer applications, I recommend stepping back to consider whether there is a more efficient way to store and process the data. This opinion is only for new applications dealing with new data. If you are dealing with legacy systems, these functions remain highly relevant and useful.
