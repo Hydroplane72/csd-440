@@ -35,7 +35,7 @@
     } elseif (mysqli_num_rows($result) === 0) {
         echo "<p>No rows found in 'pc_games'. Run MatthewPopulateTable.php first.</p>";
     } else {
-    ?>
+        ?>
         <table border="1" cellpadding="8" cellspacing="0">
             <tr>
                 <th>Date Released</th>
@@ -56,7 +56,7 @@
                 </tr>
             <?php endwhile; ?>
         </table>
-    <?php
+        <?php
     }
 
     mysqli_close($conn);
