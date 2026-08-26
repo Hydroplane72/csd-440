@@ -80,16 +80,20 @@
         <input type="text" id="Genre" name="Genre" value="<?php echo htmlspecialchars($genre); ?>">
 
         <label for="MinCost">Min Cost To Buy:</label>
-        <input type="number" id="MinCost" name="MinCost" step="0.01" min="0" value="<?php echo htmlspecialchars($minCost); ?>">
+        <input type="number" id="MinCost" name="MinCost" step="0.01" min="0"
+            value="<?php echo htmlspecialchars($minCost); ?>">
 
         <label for="MaxCost">Max Cost To Buy:</label>
-        <input type="number" id="MaxCost" name="MaxCost" step="0.01" min="0" value="<?php echo htmlspecialchars($maxCost); ?>">
+        <input type="number" id="MaxCost" name="MaxCost" step="0.01" min="0"
+            value="<?php echo htmlspecialchars($maxCost); ?>">
 
         <label for="MinHours">Min Hours Played:</label>
-        <input type="number" id="MinHours" name="MinHours" step="1" min="0" value="<?php echo htmlspecialchars($minHours); ?>">
+        <input type="number" id="MinHours" name="MinHours" step="1" min="0"
+            value="<?php echo htmlspecialchars($minHours); ?>">
 
         <label for="MaxHours">Max Hours Played:</label>
-        <input type="number" id="MaxHours" name="MaxHours" step="1" min="0" value="<?php echo htmlspecialchars($maxHours); ?>">
+        <input type="number" id="MaxHours" name="MaxHours" step="1" min="0"
+            value="<?php echo htmlspecialchars($maxHours); ?>">
 
         <input type="submit" value="Search">
     </form>
