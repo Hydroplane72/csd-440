@@ -1,0 +1,74 @@
+<!--
+    Author: Matthew Rozendaal
+    Date: 2026-08-26
+    Assignment: Module 10 - CSD-440
+    Purpose: Collect eight fields of user data and submit them to Matthew JSON.php for JSON encoding.
+    -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matthew's JSON Form</title>
+</head>
+
+<body>
+    <h1>User Data Form</h1>
+
+    <form method="POST" action="Matthew JSON.php">
+        <p>
+            <label for="fullName">Full Name:</label><br>
+            <input type="text" id="fullName" name="fullName" pattern="[A-Za-z \-']+" required>
+        </p>
+
+        <p>
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" min="1" max="120" required>
+        </p>
+
+        <p>
+            <label for="birthDate">Birth Date:</label><br>
+            <input type="date" id="birthDate" name="birthDate" required>
+        </p>
+
+        <p>
+            <label for="favoriteColor">Favorite Color:</label><br>
+            <select id="favoriteColor" name="favoriteColor" required>
+                <option value="">-- Select a color --</option>
+                <option value="Red">Red</option>
+                <option value="Green">Green</option>
+                <option value="Blue">Blue</option>
+                <option value="Purple">Purple</option>
+                <option value="Orange">Orange</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="phone">Phone Number (xxx-xxx-xxxx):</label><br>
+            <input type="tel" id="phone" name="phone" pattern="\d{3}-\d{3}-\d{4}" placeholder="360-555-0100" required>
+        </p>
+
+        <p>
+            <label for="city">City:</label><br>
+            <input type="text" id="city" name="city" required>
+        </p>
+
+        <p>
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="40" required></textarea>
+        </p>
+
+        <p>
+            <input type="submit" value="Submit">
+        </p>
+    </form>
+
+</body>
+
+</html>
